@@ -4,9 +4,9 @@ name: docs
 on:
   push:
     branches: [main]
-    paths: ["data-leakage/leakage-guard/docs/**", "data-leakage/leakage-guard/src/**", "data-leakage/leakage-guard/pyproject.toml"]
+    paths: ["data-leakage/leakage-guard/docs/**", "data-leakage/leakage-guard/src/**", "data-leakage/leakage-guard/pyproject.toml", "data-leakage/leakage-guard/locks/docs.in"]
   pull_request:
-    paths: ["data-leakage/leakage-guard/docs/**", "data-leakage/leakage-guard/src/**"]
+    paths: ["data-leakage/leakage-guard/docs/**", "data-leakage/leakage-guard/src/**", "data-leakage/leakage-guard/locks/docs.in"]
   workflow_dispatch:
 permissions:
   contents: read
